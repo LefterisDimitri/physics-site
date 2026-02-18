@@ -25,7 +25,7 @@ My work focuses on the intersection of computational modeling and experimental v
 st.header("Current Research Focus")
 st.write("I am currently investigating the Schrödinger equation for non-linear systems:")
 st.latex(r'''
-\dot{r} = \frac{GMm}{\norm{\vec{r}}}
+\ddot{r} = \frac{GMm}{r^3}
 ''')
 
 # --- INTERACTIVE SECTION: A Simple Physics Demo ---
