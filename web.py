@@ -25,7 +25,7 @@ My work focuses on the intersection of computational modeling and experimental v
 st.header("Current Research Focus")
 st.write("I am currently investigating the Schrödinger equation for non-linear systems:")
 st.latex(r'''
-i\hbar \frac{\partial}{\partial t} \Psi(\mathbf{r},t) = \left [ -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r},t) \right ] \Psi(\mathbf{r},t)
+\dot{r} = \frac{GMm}{\norm{\vec{r}}}
 ''')
 
 # --- INTERACTIVE SECTION: A Simple Physics Demo ---
